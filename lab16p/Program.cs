@@ -57,6 +57,49 @@ List<int> values = [10, 20, 30, 40];
 
 //1. 2 2. |2. -1 -3 (не совпадает). |3. 2 -1. |4. Выдаёт -1
 
+// === Итоговая задача. ===
+
+int[] articleNumbers =
+[
+    1023, 1051, 1104, 1178, 1205,
+    1260, 1302, 1410, 1508, 1612
+];
+
+string num; 
+
+do
+{
+
+    Console.Write("\nВведите артикул: ");
+    num = Console.ReadLine()!;
+    Console.WriteLine();
+} while (int.TryParse(num, out int hz) != true);
+
+int index_ln = articleNumbers.IndexOf(FindLinear(articleNumbers, int.Parse(num), out int check_in_ln));
+int index_bin = articleNumbers.IndexOf(FindBinary(articleNumbers, int.Parse(num), out int check_in_bin));
+
+
+if (index_ln != -1)
+{
+    Console.WriteLine("Линейный поиск: ");
+    Console.WriteLine($"Индекс: {index_ln}");
+    Console.WriteLine($"Проверок: {check_in_ln}\n");
+
+    Console.WriteLine("Бинарный поиск: ");
+    Console.WriteLine($"Индекс: {index_bin}");
+    Console.WriteLine($"Проверок: {check_in_bin}");
+}
+else
+{
+        Console.WriteLine("Линейный поиск: ");
+    Console.WriteLine($"Товар не найден");
+    Console.WriteLine($"Проверок: {check_in_ln}\n");
+
+    Console.WriteLine("Бинарный поиск: ");
+    Console.WriteLine("Товар не найден");
+    Console.WriteLine($"Проверок: {check_in_bin}");
+}
+
 int FindBinary(int[] numbers,int target,out int check)
 {
     int left = 0;
@@ -73,13 +116,13 @@ int FindBinary(int[] numbers,int target,out int check)
         {
             return numbers[mid];
         }
-        else if (target > mid)
+        else if (target > numbers[mid])
         {
-            left += mid;
+            left = mid+1;
         }
-        else if (target < mid)
+        else if (target < numbers[mid])
         {
-            right -= mid;
+            right = mid-1;
         }
     }
 
