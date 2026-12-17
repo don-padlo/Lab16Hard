@@ -1,0 +1,14 @@
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\bin\Debug\net10.0\lab16p.exe
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\bin\Debug\net10.0\lab16p.deps.json
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\bin\Debug\net10.0\lab16p.runtimeconfig.json
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\bin\Debug\net10.0\lab16p.dll
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\bin\Debug\net10.0\lab16p.pdb
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\obj\Debug\net10.0\lab16p.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\obj\Debug\net10.0\lab16p.AssemblyInfoInputs.cache
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\obj\Debug\net10.0\lab16p.AssemblyInfo.cs
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\obj\Debug\net10.0\lab16p.csproj.CoreCompileInputs.cache
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\obj\Debug\net10.0\lab16p.dll
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\obj\Debug\net10.0\refint\lab16p.dll
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\obj\Debug\net10.0\lab16p.pdb
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\obj\Debug\net10.0\lab16p.genruntimeconfig.cache
+C:\Users\ivady\Documents\Lab16_Hard\lab16p\obj\Debug\net10.0\ref\lab16p.dll
